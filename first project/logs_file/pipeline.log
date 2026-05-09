@@ -1,0 +1,15 @@
+2026-05-06 19:05:25,219 - INFO - pipline started
+2026-05-06 19:05:25,220 - INFO - Searching for latest json file
+2026-05-06 19:05:25,221 - INFO - latest file selected :C:\Users\hamen\OneDrive\Desktop\project\small_project_real\Data\Raw_files\crypto_raw_26-05-06_09-42-28.json
+2026-05-06 19:05:25,221 - INFO - convertion started
+2026-05-06 19:05:25,223 - INFO - json to dataframe convertion succesfuly
+2026-05-06 19:05:25,224 - INFO - convertion started
+2026-05-06 19:05:25,231 - INFO - CSV succesfuly created at C:\Users\hamen\OneDrive\Desktop\project\small_project_real\Data\clean_csv_files\crypto_2026-05-06_19-05-25.csv
+2026-05-06 19:05:25,231 - INFO - transform convertion completed
+2026-05-06 19:05:25,232 - INFO - searching for latest csv file
+2026-05-06 19:05:25,234 - INFO - latest file selected succesfuly
+2026-05-06 19:05:25,234 - INFO - data tranformation started
+2026-05-06 19:05:25,353 - INFO - Loaded 2 rows inserted into database
+2026-05-06 19:05:25,354 - INFO - connection closed
+2026-05-06 19:05:25,355 - INFO - csv to sql convertion completed
+2026-05-06 19:05:25,355 - INFO - Pipline completed succesfully
